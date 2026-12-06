@@ -1,6 +1,6 @@
 {
   "meta": {
-    "erstellt_am": "2026-12-05T23:11:39Z",
+    "erstellt_am": "2026-12-06T07:20:43Z",
     "quelle": "Deutscher Wetterdienst (DWD) Open Data",
     "url": "https://opendata.dwd.de/",
     "stationen": {
@@ -49514,11 +49514,6 @@
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
-          "tag": "2026-10-24",
-          "tmax": 10.1,
-          "tmean": 7.8
-        },
-        {
           "tag": "2026-10-25",
           "tmax": 10.8,
           "tmean": 8.9
@@ -49737,10 +49732,6 @@
       ],
       "regen_tage": [
         {
-          "tag": "2026-10-24",
-          "regen_30d": 64.0
-        },
-        {
           "tag": "2026-10-25",
           "regen_30d": 78.3
         },
@@ -49911,11 +49902,6 @@
       "temp_aktuell_stunde": 3.5,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-10-24",
-          "tmax": 11.2,
-          "tmean": 8.9
-        },
         {
           "tag": "2026-10-25",
           "tmax": 12.4,
@@ -50135,10 +50121,6 @@
       ],
       "regen_tage": [
         {
-          "tag": "2026-10-24",
-          "regen_30d": 60.2
-        },
-        {
           "tag": "2026-10-25",
           "regen_30d": 75.6
         },
@@ -50309,11 +50291,6 @@
       "temp_aktuell_stunde": 1.4,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-10-24",
-          "tmax": 9.7,
-          "tmean": 7.1
-        },
         {
           "tag": "2026-10-25",
           "tmax": 10.8,
@@ -50533,10 +50510,6 @@
       ],
       "regen_tage": [
         {
-          "tag": "2026-10-24",
-          "regen_30d": 73.6
-        },
-        {
           "tag": "2026-10-25",
           "regen_30d": 89.7
         },
@@ -50709,11 +50682,6 @@
       "temp_aktuell_stunde": 2.8,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-10-24",
-          "tmax": 11.6,
-          "tmean": 8.7
-        },
         {
           "tag": "2026-10-25",
           "tmax": 12.7,
@@ -50933,10 +50901,6 @@
       ],
       "regen_tage": [
         {
-          "tag": "2026-10-24",
-          "regen_30d": 79.8
-        },
-        {
           "tag": "2026-10-25",
           "regen_30d": 90.6
         },
@@ -51108,11 +51072,6 @@
       "temp_aktuell_stunde": 4.1,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-10-24",
-          "tmax": 11.5,
-          "tmean": 9.1
-        },
         {
           "tag": "2026-10-25",
           "tmax": 14.0,
@@ -51332,10 +51291,6 @@
       ],
       "regen_tage": [
         {
-          "tag": "2026-10-24",
-          "regen_30d": 82.7
-        },
-        {
           "tag": "2026-10-25",
           "regen_30d": 90.7
         },
@@ -51507,11 +51462,6 @@
       "temp_aktuell_stunde": 1.3,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-10-24",
-          "tmax": 9.0,
-          "tmean": 7.0
-        },
         {
           "tag": "2026-10-25",
           "tmax": 11.6,
@@ -51731,10 +51681,6 @@
       ],
       "regen_tage": [
         {
-          "tag": "2026-10-24",
-          "regen_30d": 97.2
-        },
-        {
           "tag": "2026-10-25",
           "regen_30d": 115.6
         },
@@ -51905,11 +51851,6 @@
       "temp_aktuell_stunde": 2.3,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-10-24",
-          "tmax": 8.9,
-          "tmean": 6.9
-        },
         {
           "tag": "2026-10-25",
           "tmax": 11.0,
@@ -52128,10 +52069,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-10-24",
-          "regen_30d": 133.2
-        },
         {
           "tag": "2026-10-25",
           "regen_30d": 158.6
