@@ -1,6 +1,6 @@
 {
   "meta": {
-    "erstellt_am": "2026-12-14T07:44:59Z",
+    "erstellt_am": "2026-12-15T04:59:11Z",
     "quelle": "Deutscher Wetterdienst (DWD) Open Data",
     "url": "https://opendata.dwd.de/",
     "stationen": {
@@ -49510,14 +49510,9 @@
   },
   "aktuell": {
     "ensheim": {
-      "temp_aktuell_stunde": 0.8,
+      "temp_aktuell_stunde": 5.5,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 9.0,
-          "tmean": 5.0
-        },
         {
           "tag": "2026-11-03",
           "tmax": 6.0,
@@ -49717,6 +49712,11 @@
           "tag": "2026-12-12",
           "tmax": 3.5,
           "tmean": 1.7
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 8.7,
+          "tmean": 4.6
         }
       ],
       "temp_heute_max": null,
@@ -49731,10 +49731,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 74.7
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 74.6
@@ -49894,19 +49890,18 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 112.0
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 114.7
         }
       ],
-      "regen_30d_aktuell": 112.0
+      "regen_30d_aktuell": 114.7
     },
     "burbach": {
-      "temp_aktuell_stunde": 2.2,
+      "temp_aktuell_stunde": 6.7,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 10.5,
-          "tmean": 4.8
-        },
         {
           "tag": "2026-11-03",
           "tmax": 7.7,
@@ -50106,6 +50101,11 @@
           "tag": "2026-12-12",
           "tmax": 5.1,
           "tmean": 2.6
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 9.9,
+          "tmean": 5.9
         }
       ],
       "temp_heute_max": null,
@@ -50120,10 +50120,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 73.3
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 73.3
@@ -50283,19 +50279,18 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 102.6
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 105.5
         }
       ],
-      "regen_30d_aktuell": 102.6
+      "regen_30d_aktuell": 105.5
     },
     "berus": {
-      "temp_aktuell_stunde": 0.9,
+      "temp_aktuell_stunde": 5.2,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 9.2,
-          "tmean": 5.2
-        },
         {
           "tag": "2026-11-03",
           "tmax": 5.9,
@@ -50495,6 +50490,11 @@
           "tag": "2026-12-12",
           "tmax": 3.3,
           "tmean": 1.4
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 8.6,
+          "tmean": 4.9
         }
       ],
       "temp_heute_max": null,
@@ -50509,10 +50509,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 84.2
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 84.0
@@ -50672,21 +50668,20 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 91.3
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 94.5
         }
       ],
-      "regen_30d_aktuell": 91.3
+      "regen_30d_aktuell": 94.5
     },
     "homburg": {},
     "merzig": {},
     "neunkirchen": {
-      "temp_aktuell_stunde": 2.3,
+      "temp_aktuell_stunde": 6.8,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 10.2,
-          "tmean": 3.9
-        },
         {
           "tag": "2026-11-03",
           "tmax": 7.3,
@@ -50886,6 +50881,11 @@
           "tag": "2026-12-12",
           "tmax": 4.6,
           "tmean": 2.5
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 9.6,
+          "tmean": 5.6
         }
       ],
       "temp_heute_max": null,
@@ -50900,10 +50900,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 85.8
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 85.5
@@ -51063,20 +51059,19 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 134.3
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 138.1
         }
       ],
-      "regen_30d_aktuell": 134.3
+      "regen_30d_aktuell": 138.1
     },
     "nohfelden": {},
     "perl": {
-      "temp_aktuell_stunde": 3.6,
+      "temp_aktuell_stunde": 6.3,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 10.1,
-          "tmean": 6.1
-        },
         {
           "tag": "2026-11-03",
           "tmax": 7.9,
@@ -51276,6 +51271,11 @@
           "tag": "2026-12-12",
           "tmax": 5.1,
           "tmean": 2.0
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 10.5,
+          "tmean": 6.7
         }
       ],
       "temp_heute_max": null,
@@ -51290,10 +51290,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 82.9
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 82.9
@@ -51453,20 +51449,19 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 78.4
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 79.7
         }
       ],
-      "regen_30d_aktuell": 78.4
+      "regen_30d_aktuell": 79.7
     },
     "schmelz": {},
     "tholey": {
-      "temp_aktuell_stunde": 0.9,
+      "temp_aktuell_stunde": 5.0,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 9.0,
-          "tmean": 5.5
-        },
         {
           "tag": "2026-11-03",
           "tmax": 5.6,
@@ -51666,6 +51661,11 @@
           "tag": "2026-12-12",
           "tmax": 2.6,
           "tmean": 1.4
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 8.2,
+          "tmean": 4.3
         }
       ],
       "temp_heute_max": null,
@@ -51680,10 +51680,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 110.4
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 110.4
@@ -51843,19 +51839,18 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 133.0
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 137.8
         }
       ],
-      "regen_30d_aktuell": 133.0
+      "regen_30d_aktuell": 137.8
     },
     "weiskirchen": {
-      "temp_aktuell_stunde": 1.2,
+      "temp_aktuell_stunde": 5.6,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
-        {
-          "tag": "2026-11-02",
-          "tmax": 9.7,
-          "tmean": 6.2
-        },
         {
           "tag": "2026-11-03",
           "tmax": 6.2,
@@ -52055,6 +52050,11 @@
           "tag": "2026-12-12",
           "tmax": 2.9,
           "tmean": 1.8
+        },
+        {
+          "tag": "2026-12-13",
+          "tmax": 8.5,
+          "tmean": 4.5
         }
       ],
       "temp_heute_max": null,
@@ -52069,10 +52069,6 @@
         }
       ],
       "regen_tage": [
-        {
-          "tag": "2026-11-02",
-          "regen_30d": 154.3
-        },
         {
           "tag": "2026-11-03",
           "regen_30d": 154.3
@@ -52232,9 +52228,13 @@
         {
           "tag": "2026-12-12",
           "regen_30d": 155.4
+        },
+        {
+          "tag": "2026-12-13",
+          "regen_30d": 158.8
         }
       ],
-      "regen_30d_aktuell": 155.4
+      "regen_30d_aktuell": 158.8
     }
   }
 }
