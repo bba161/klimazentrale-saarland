@@ -1,6 +1,6 @@
 {
   "meta": {
-    "erstellt_am": "2027-01-02T03:25:26Z",
+    "erstellt_am": "2027-01-02T11:21:56Z",
     "quelle": "Deutscher Wetterdienst (DWD) Open Data",
     "url": "https://opendata.dwd.de/",
     "stationen": {
@@ -49510,7 +49510,7 @@
   },
   "aktuell": {
     "ensheim": {
-      "temp_aktuell_stunde": 3.2,
+      "temp_aktuell_stunde": 2.8,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -49717,17 +49717,26 @@
           "tag": "2026-12-31",
           "tmax": 5.8,
           "tmean": 4.4
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 5.5,
+          "tmean": 3.6
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 33
+          "anzahl": 32
         },
         {
           "jahr": 2026,
           "anzahl": 78
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -49894,12 +49903,16 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 54.5
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 71.2
         }
       ],
-      "regen_30d_aktuell": 54.5
+      "regen_30d_aktuell": 71.2
     },
     "burbach": {
-      "temp_aktuell_stunde": 4.8,
+      "temp_aktuell_stunde": 4.2,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -50106,17 +50119,26 @@
           "tag": "2026-12-31",
           "tmax": 6.7,
           "tmean": 5.5
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 6.5,
+          "tmean": 4.9
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 38
+          "anzahl": 37
         },
         {
           "jahr": 2026,
           "anzahl": 95
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -50283,12 +50305,16 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 50.3
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 63.8
         }
       ],
-      "regen_30d_aktuell": 50.3
+      "regen_30d_aktuell": 63.8
     },
     "berus": {
-      "temp_aktuell_stunde": 3.6,
+      "temp_aktuell_stunde": 2.4,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -50495,17 +50521,26 @@
           "tag": "2026-12-31",
           "tmax": 5.5,
           "tmean": 4.1
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 4.7,
+          "tmean": 3.1
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 28
+          "anzahl": 27
         },
         {
           "jahr": 2026,
           "anzahl": 82
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -50672,14 +50707,18 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 58.3
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 67.4
         }
       ],
-      "regen_30d_aktuell": 58.3
+      "regen_30d_aktuell": 67.4
     },
     "homburg": {},
     "merzig": {},
     "neunkirchen": {
-      "temp_aktuell_stunde": 4.2,
+      "temp_aktuell_stunde": 3.0,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -50886,17 +50925,26 @@
           "tag": "2026-12-31",
           "tmax": 6.7,
           "tmean": 5.4
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 6.3,
+          "tmean": 4.2
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 36
+          "anzahl": 35
         },
         {
           "jahr": 2026,
           "anzahl": 88
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -51063,13 +51111,17 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 70.7
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 91.8
         }
       ],
-      "regen_30d_aktuell": 70.7
+      "regen_30d_aktuell": 91.8
     },
     "nohfelden": {},
     "perl": {
-      "temp_aktuell_stunde": 5.1,
+      "temp_aktuell_stunde": 3.8,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -51276,17 +51328,26 @@
           "tag": "2026-12-31",
           "tmax": 7.4,
           "tmean": 5.9
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 6.9,
+          "tmean": 4.6
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 38
+          "anzahl": 37
         },
         {
           "jahr": 2026,
           "anzahl": 83
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -51453,13 +51514,17 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 55.1
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 74.6
         }
       ],
-      "regen_30d_aktuell": 55.1
+      "regen_30d_aktuell": 74.6
     },
     "schmelz": {},
     "tholey": {
-      "temp_aktuell_stunde": 3.4,
+      "temp_aktuell_stunde": 1.4,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -51666,17 +51731,26 @@
           "tag": "2026-12-31",
           "tmax": 5.6,
           "tmean": 4.0
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 5.0,
+          "tmean": 2.8
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 22
+          "anzahl": 21
         },
         {
           "jahr": 2026,
           "anzahl": 72
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -51843,12 +51917,16 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 84.1
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 102.1
         }
       ],
-      "regen_30d_aktuell": 84.1
+      "regen_30d_aktuell": 102.1
     },
     "weiskirchen": {
-      "temp_aktuell_stunde": 2.9,
+      "temp_aktuell_stunde": 1.6,
       "temp_aktuell_zeit": "23:00 Uhr",
       "temp_tage": [
         {
@@ -52055,17 +52133,26 @@
           "tag": "2026-12-31",
           "tmax": 5.5,
           "tmean": 3.8
+        },
+        {
+          "tag": "2027-01-01",
+          "tmax": 4.6,
+          "tmean": 2.5
         }
       ],
       "temp_heute_max": null,
       "sommertage_recent": [
         {
           "jahr": 2025,
-          "anzahl": 34
+          "anzahl": 33
         },
         {
           "jahr": 2026,
           "anzahl": 77
+        },
+        {
+          "jahr": 2027,
+          "anzahl": 0
         }
       ],
       "regen_tage": [
@@ -52232,9 +52319,13 @@
         {
           "tag": "2026-12-31",
           "regen_30d": 110.1
+        },
+        {
+          "tag": "2027-01-01",
+          "regen_30d": 136.3
         }
       ],
-      "regen_30d_aktuell": 110.1
+      "regen_30d_aktuell": 136.3
     }
   }
 }
